@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below and the archived version of the code."
+title: "VSCC tests for VaR backtests: replication code and data"
+type: software
+version: 1.0.0
+date-released: 2026-11-29
+license: MIT
+repository-code: "https://github.com/gwananii/vscc-var-backtests"
+keywords:
+  - Value-at-Risk
+  - backtesting
+  - conditional coverage
+  - volatility states
+  - risk management
+authors:
+  - family-names: Gwanani
+    given-names: Isaac
+    email: gwananii@gmail.com
+    affiliation: "Department of Mathematics and Computational Science, University of Zimbabwe"
+  - family-names: Dhliwayo
+    given-names: Lawrence
+    affiliation: "Department of Mathematics and Computational Science, University of Zimbabwe"
+  - family-names: Nadarajah
+    given-names: Saralees
+    affiliation: "Department of Mathematics, University of Manchester"
+  - family-names: Makurumidze
+    given-names: Shepard
+    affiliation: "Faculty of Business Management Sciences and Economics, University of Zimbabwe"
+preferred-citation:
+  type: article
+  title: "Instruments for VaR Backtests: Volatility States and the Detection of Stress-Period Failures"
+  year: 2026
+  status: submitted
+  authors:
+    - family-names: Gwanani
+      given-names: Isaac
+    - family-names: Dhliwayo
+      given-names: Lawrence
+    - family-names: Nadarajah
+      given-names: Saralees
+    - family-names: Makurumidze
+      given-names: Shepard
