@@ -1,0 +1,8 @@
+# Versions used to produce the results in paper_results/ (Python 3.12)
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+arch==9.0.0
+statsmodels==0.15.0
+matplotlib==3.10.*
+yfinance
