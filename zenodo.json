@@ -1,0 +1,14 @@
+{
+  "title": "VSCC tests for VaR backtests: replication code and data",
+  "upload_type": "software",
+  "description": "Replication code and data for \"Instruments for VaR Backtests: Volatility States and the Detection of Stress-Period Failures\". Reproduces every table and figure of the paper and its online appendix, and provides the volatility-state conditional coverage (VSCC) tests for use on other VaR forecasts.",
+  "creators": [
+    {"name": "Gwanani, Isaac", "affiliation": "University of Zimbabwe"},
+    {"name": "Dhliwayo, Lawrence", "affiliation": "University of Zimbabwe"},
+    {"name": "Nadarajah, Saralees", "affiliation": "University of Manchester"},
+    {"name": "Makurumidze, Shepard", "affiliation": "University of Zimbabwe"}
+  ],
+  "license": "MIT",
+  "keywords": ["Value-at-Risk", "backtesting", "conditional coverage", "volatility states", "risk management"],
+  "access_right": "open"
+}
