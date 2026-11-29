@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Results of your own runs (the paper's results are kept in paper_results/)
+/quick_run/
+/completed_steps.json
+/res*.json
+/statspre_*.npz
+/statsdqx_*.npz
+/emp_series/
+/emp_banks/
+/emp_portfolios/
+/figures/
+
+# Bank prices: downloaded from Yahoo Finance on first use, not redistributed
+data/bank_prices.csv
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
